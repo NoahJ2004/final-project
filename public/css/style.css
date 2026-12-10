@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #212529;
+    background-color: white;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 8px 3.5%;
+}
+
+.site-header a {
+    width: 20%;
+}
+
+.logo {
+    width: 100%;
+    max-width: 220px;
+}
+
+.site-header h2 {
+    flex: 1;
+    text-align: center;
+    color: coral;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0;
+}
+
+main {
+    padding: 0 1.5% 20px;
+}
+
+.page-title {
+    text-align: center;
+    color: coral;
+    margin: 25px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+th {
+    text-align: left;
+    border-bottom: 2px solid #212529;
+}
+
+th,
+td {
+    padding: 8px;
+    vertical-align: top;
+}
+
+td {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.houses-table th:nth-child(1) {
+    width: 38%;
+}
+
+.houses-table th:nth-child(2) {
+    width: 25%;
+}
+
+.houses-table th:nth-child(3) {
+    width: 21%;
+}
+
+.red-price {
+    color: #dc3545;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 13px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.delete {
+    background-color: #dc3545;
+}
+
+.add {
+    background-color: #0d6efd;
+}
+
+.delete:hover {
+    background-color: #bb2d3b;
+}
+
+.add:hover {
+    background-color: #0b5ed7;
+}
+
+.house-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.house-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.house-info h3 {
+    margin: 8px 0;
+}
+
+.house-info h1 {
+    font-size: 26px;
+    margin: 8px 0;
+}
+
+.asking-price {
+    color: coral;
+    font-size: 32px;
+    margin: 10px 0 24px;
+}
+
+.description {
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.bids-table td,
+.bids-table th {
+    padding: 4px;
+}
+
+.bids-table th:first-child {
+    width: 30%;
+}
+
+.bids-table th:nth-child(2) {
+    width: 41%;
+}
+
+.bid-form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.bid-form input {
+    width: 29%;
+    padding: 9px 4px;
+    font-size: 16px;
+    border: 1px solid #888;
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .house-details {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header h2 {
+        font-size: 18px;
+    }
+}
