@@ -1,3 +1,4 @@
+
 const express = require("express");
 const chalk = require("chalk");
 const debug = require("debug")("app");
@@ -10,8 +11,11 @@ const PORT = process.env.PORT || 4000;
 app.use(morgan("tiny"));
 app.use(express.static(path.join(__dirname, "/public/")));
 
+app.set("views", "./views");
+app.set("view engine", "ejs");
+
 app.get("/", (req, res) => {
-    res.send("<h1>Houses currently on the market</h1>");
+    res.render("index");
 });
 
 app.get("/house/add", (req, res) => {
@@ -23,7 +27,7 @@ app.get("/house/:houseId/delete", (req, res) => {
 });
 
 app.get("/house/:houseId/bids", (req, res) => {
-    res.send("<h1>Bids of house displayed here</h1>");
+    res.render("bids", { houseId: req.params.houseId });
 });
 
 app.get("/house/:houseId/bid/add", (req, res) => {

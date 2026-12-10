@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Globomantics - Houses</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <%- include("header") %>
+
+    <main>
+        <h3 class="page-title">Houses currently on the market</h3>
+
+        <table class="houses-table">
+            <thead>
+                <tr>
+                    <th>Address</th>
+                    <th>Country</th>
+                    <th>Asking Price</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>12 Valley of Kings, Geneva</td>
+                    <td>Switzerland</td>
+                    <td class="red-price">$900,000</td>
+                    <td><a class="btn delete" href="/house/1/delete">Delete</a></td>
+                </tr>
+                <tr>
+                    <td>89 Road of Forks, Bern</td>
+                    <td>Switzerland</td>
+                    <td class="red-price">$500,000</td>
+                    <td><a class="btn delete" href="/house/2/delete">Delete</a></td>
+                </tr>
+                <tr>
+                    <td>Grote Hof 12, Amsterdam</td>
+                    <td>The Netherlands</td>
+                    <td>$200,500</td>
+                    <td><a class="btn delete" href="/house/3/delete">Delete</a></td>
+                </tr>
+                <tr>
+                    <td>Meel Kade 321, The Hague</td>
+                    <td>The Netherlands</td>
+                    <td>$259,500</td>
+                    <td><a class="btn delete" href="/house/4/delete">Delete</a></td>
+                </tr>
+                <tr>
+                    <td>Oude Gracht 32, Utrecht</td>
+                    <td>The Netherlands</td>
+                    <td>$400,500</td>
+                    <td><a class="btn delete" href="/house/5/delete">Delete</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a class="btn add" href="/house/add">Add</a>
+    </main>
+
+</body>
+</html>
